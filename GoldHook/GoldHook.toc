@@ -1,0 +1,40 @@
+## Interface: 120100, 16001, 50400, 20504, 11506
+## Title: |cffffd100GoldHook|r
+## Notes: Multi-version Fishing QoL, Gold/Hour Tracker, AH Scanner, Loot Analytics & Crafting Profit Advisor (Retail, WoW: Forever & Classic)
+## Author: Gabi Moise
+## Version: 0.2.0
+## SavedVariables: GoldHookDB
+## SavedVariablesPerCharacter: GoldHookCharDB
+## OptionalDeps: Auctionator, TradeSkillMaster
+## IconTexture: Interface\Icons\Trade_Fishing
+# Uncomment and set your CurseForge Project ID once created:
+# ## X-Curse-Project-ID: 000000
+
+# Core
+Core\Init.lua
+Core\Compat.lua
+Core\Events.lua
+Core\Database.lua
+
+# Data
+Data\Recipes.lua
+
+# Modules
+Modules\EconomyEngine.lua
+Modules\AuctionScanner.lua
+Modules\CraftingAdvisor.lua
+Modules\SessionManager.lua
+Modules\LootTracker.lua
+Modules\FishingQoL.lua
+Modules\AnalyticsData.lua
+
+# UI
+UI\Theme.lua
+UI\SessionHUD.lua
+UI\AnalyticsWindow.lua
+UI\Tooltip.lua
+UI\MinimapButton.lua
+UI\SettingsPanel.lua
+
+# Commands (registered last so all modules are ready)
+Core\SlashCommands.lua

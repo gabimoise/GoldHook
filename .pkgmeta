@@ -1,0 +1,11 @@
+package-as: GoldHook
+
+move-folders:
+  GoldHook/GoldHook: GoldHook
+
+ignore:
+  - tests
+  - PLAN.md
+  - .github
+  - .gitignore
+  - .pkgmeta

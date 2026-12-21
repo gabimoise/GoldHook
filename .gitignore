@@ -1,0 +1,10 @@
+# Release archives
+*.zip
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
